@@ -1,0 +1,71 @@
+{
+    "create":{
+        "user":{
+            "name": "Luna Lovegood",
+            "email": "luna.lovegood@hogwarts.com",
+            "password": "pwd123"
+
+        },
+        "task":{
+            "name": "Criar uma nova versão do Ipod",
+            "tags": ["ios","music", "ipod"]
+
+        }
+    },
+
+    "duplicate":{
+        "user":{
+            "name": "Lucius Malfoy",
+            "email": "luciusmalfoy@hogwarts.com",
+            "password": "pwd123"
+
+        },
+        "task":{
+            "name": "Recrutar novos comensais",
+            "tags": []
+
+        }
+    },
+
+    "tags_limit":{
+        "user":{
+            "name": "Tom Riddle",
+            "email": "tomriddle@hogwarts.com",
+            "password": "pwd123"
+
+        },
+        "task":{
+            "name": "Recrutar novos comensais",
+            "tags": ["avada","crucius", "imperius", "sectusempra"]
+
+        }
+    },
+
+    "done":{
+        "user":{
+            "name": "Hermione Granger",
+            "email": "hermione.granger@hogwarts.com",
+            "password": "pwd123"
+
+        },
+        "task":{
+            "name": "Recrutar para Armada Dumbledore",
+            "tags": ["harry","defesa", "magia"]
+
+        }
+    },
+
+    "delete":{
+        "user":{
+            "name": "Rony Weasley",
+            "email": "ronyweasley@hogwarts.com",
+            "password": "pwd123"
+
+        },
+        "task":{
+            "name": "Jogar Xadrex Bruxo",
+            "tags": ["jogo","defesa", "estratégia"]
+
+        }
+    }
+}
